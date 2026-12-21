@@ -229,6 +229,6 @@ What to notice in the output:
 
 Group project for **CSE325 Operating System**, Department of Computer Science and Engineering, East West University.
 
-**Developed by [Md Mahir Hasan Shuvo](https://github.com/ADD_YOUR_USERNAME):** implementation, Linux setup (Ubuntu on VirtualBox), building and testing.
+**Developed by [Md Mahir Hasan Shuvo](https://github.com/muhammad-mahirr):** implementation, Linux setup (Ubuntu on VirtualBox), building and testing.
 
 **Team members:** Ankita Saha, Md Jumratul Islam Rafi
